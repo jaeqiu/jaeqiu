@@ -7,4 +7,6 @@ I am interested in:
 - Mobile App development
 - Data science, ML/AI
 - Web Development
-- Embedded systems (Robotics, 3D printing, microcontrollers) 
+- Embedded systems (Robotics, 3D printing, microcontrollers)
+- Creative work (Video Editing, Graphic Design, 3D modelling, Cinematography)
+- Skateboarding
